@@ -3,9 +3,9 @@
 import os
 
 RECIPE = (
-    "Steam-toast a bun; sear a 45g salted beef patty 60s, flip, top with "
-    "American cheese to melt; add ketchup, mustard, diced onion, 2 pickles; "
-    "wrap 30s to steam."
+    "Steam-toast a bun; smash 45g salted beef, sear 60s till "
+    "crisp-edged, flip, melt American cheese; add ketchup, mustard, "
+    "onion, 2 pickles; wrap 30s to steam."
 )
 
 
